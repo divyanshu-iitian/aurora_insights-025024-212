@@ -1,0 +1,1 @@
+from core.auth import generate_auth_token
